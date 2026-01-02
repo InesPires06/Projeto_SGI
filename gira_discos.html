@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto SGI</title>
+    <link rel="icon" type="image/png" href="./files/La-redoute-brand-logo.png">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/font.css">
+    
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/category.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="index.html" class="navbar-logo">
+            <img src="files/la-redoute-logo.png" width="500px" alt="Site Logo">
+        </a>
+
+        <a href="error.html" class="navbar-menu-button no-underline">
+            <img src="files/menu.svg" alt="Menu Icon" class="navbar-menu-icon-img">
+            <p class="navbar-menu-text">MENU</p>
+        </a>
+
+        <div class="navbar-search-bar">
+            <div class="navbar-search-icon">
+                <img src="files/lupa.png" alt="Search Icon" class="navbar-search-icon-img">
+            </div>
+            <input type="text" placeholder="O que procura?" class="navbar-search-text">
+        </div>
+
+        <a href="error.html" class="navbar-login-element">
+            <button class="navbar-svg-button">
+                <img src="files/login.svg" alt="Login Icon" class="navbar-login-icon-img">
+            </button>
+        </a>
+
+        <a href="error.html" class="navbar-heart-element">
+            <button class="navbar-svg-button">
+                <img src="files/coracao.png" alt="Coracao Icon" class="navbar-heart-icon-img">
+            </button>
+        </a>
+
+        <a href="error.html" class="navbar-cart-element">
+            <button class="navbar-svg-button">
+                <img src="files/cart.svg" alt="Cart Icon" class="navbar-cart-icon-img">
+            </button>
+        </a>
+    </div>
+
+    <!-- MAIN -->
+    <main class="page-container">
+        <div class="product-details">
+            <!-- Imagem do Produto -->
+            <div class="product-left-area">
+                <img src="files/products/product3.png" alt="Gira-discos" class="object-image" id="productImage">
+                <a href="interface.html">
+                    <button class="navigate-3d-button">
+                        <img src="files/3d.svg" alt="Navigate in 3D">
+                    </button>
+                </a>
+            </div>
+
+            <!-- Detalhes do Produto -->
+            <div class="product-right-area">
+                <h3 class="page-category">La Redoute / High-Tech / Som / Audio,hifi / Gira-discos</h3>
+                <br>
+                <h2 class="product-brand">Gira-discos, da Lenco</h2>
+                <h1 class="product-name">Colunas incorporados nos pés (2x2W).</h1>
+                <h1 class="product-price">79.99€</h1>
+
+                <!-- Dropdown de materiais -->
+                <div class="container" style="max-width: 400px;">
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="dropdown flex-grow-1">
+                            <button
+                                class="btn btn-outline-secondary dropdown-toggle w-100 text-start"
+                                 id="materialDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span id="selectedMaterial" class="text-muted">Selecionar um material</span>
+                            </button>
+                            <ul class="dropdown-menu w-100" aria-labelledby="materialDropdown">
+                                <li><button class="dropdown-item disabled">Selecionar um material</button></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><button class="dropdown-item d-flex align-items-center" data-material="Madeira">🪵 Madeira</button></li>
+                                <li><button class="dropdown-item d-flex align-items-center" data-material="Metal">🔩 Metal</button></li>
+                                <li><button class="dropdown-item d-flex align-items-center" data-material="Plastico">⚙️ Plástico</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <br>
+
+                <!-- Botão adicionar ao carrinho -->
+                <div class="container" style="max-width: 400px;">
+                    <div class="d-flex gap-2">
+                        <a href="error.html" class="no-underline flex-grow-1">
+                            <button class="add-cart-button w-100">
+                                <span class="add-to-cart-text">JUNTAR AO CARRINHO</span>
+                            </button>
+                        </a>
+                        <div class="heart">
+                            <img src="files/like.png" class="heart">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-laredoute">
+        <div class="footer-benefits py-4">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-3"><i class="bi bi-truck fs-3"></i>
+                        <p>Entrega</p>
+                    </div>
+                    <div class="col-md-3"><i class="bi bi-arrow-repeat fs-3"></i>
+                        <p>Trocas & Devoluções</p>
+                    </div>
+                    <div class="col-md-3"><i class="bi bi-credit-card fs-3"></i>
+                        <p>Pagamento Seguro</p>
+                    </div>
+                    <div class="col-md-3"><i class="bi bi-headset fs-3"></i>
+                        <p>Apoio ao Cliente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <div class="container footer-collapsible" id="footerCollapsible">
+                <div class="row py-5">
+                    <div class="col-md-3">
+                        <h6 class="footer-title">La Redoute</h6>
+                        <ul>
+                            <li><a href="#">Quem somos</a></li>
+                            <li><a href="#">Contactos</a></li>
+                            <li><a href="#">Sustentabilidade</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6 class="footer-title">Serviços</h6>
+                        <ul>
+                            <li><a href="#">Ajuda</a></li>
+                            <li><a href="#">Trocas e devoluções</a></li>
+                            <li><a href="#">Newsletter</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6 class="footer-title">Marcas exclusivas</h6>
+                        <ul>
+                            <li><a href="#">AM.PM</a></li>
+                            <li><a href="#">Intérieurs</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6 class="footer-title">Universo La Redoute</h6>
+                        <ul>
+                            <li><a href="#">Inspiração</a></li>
+                            <li><a href="#">Vídeos</a></li>
+                            <li><a href="#">APP</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-toggle" id="footerToggle">
+                <span class="footer-toggle-text">Mostrar mais</span>
+                <i class="bi bi-chevron-down"></i>
+            </div>
+        </div>
+
+        <div class="footer-legal py-3">
+            <div class="container text-center">
+                La Redoute
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Footer toggle
+            const toggle = document.getElementById('footerToggle');
+            const collapsible = document.getElementById('footerCollapsible');
+            const text = toggle.querySelector('.footer-toggle-text');
+            if (toggle && collapsible) {
+                toggle.addEventListener('click', () => {
+                    const isOpen = collapsible.classList.toggle('open');
+                    toggle.classList.toggle('open');
+                    text.textContent = isOpen ? 'Mostrar menos' : 'Mostrar mais';
+                });
+            }
+
+            // Dropdown de materiais e troca de imagem
+            const productImage = document.getElementById('productImage');
+            const selected = document.getElementById('selectedMaterial');
+
+            document.querySelectorAll('.dropdown-item').forEach(item => {
+                item.addEventListener('click', function () {
+                    const material = this.dataset.material;
+                    if (!material) return;
+
+                    // Atualiza texto do dropdown
+                    selected.textContent = material;
+                    selected.classList.remove('text-muted');
+
+                    // Troca imagem do produto
+                    switch (material) {
+                        case "Madeira":
+                            productImage.src = "files/products/product3.png";
+                            break;
+                        case "Metal":
+                            productImage.src = "files/products/metal.png";
+                            break;
+                        case "Plastico":
+                            productImage.src = "files/products/plastico.png";
+                            break;
+                        default:
+                            productImage.src = "files/products/product3.png";
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
